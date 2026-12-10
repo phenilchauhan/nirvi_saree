@@ -15,7 +15,7 @@
   --wa:#25d366;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:110px}
+html{scroll-behavior:smooth;scroll-padding-top:110px;overflow-x:hidden}
 body{font:16px/1.6 Jost,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.02;letter-spacing:-.01em}
 img{display:block;max-width:100%}
@@ -508,6 +508,36 @@ body.on-pdp .fab{display:none}
   .bridal-side .btn{padding:13px 16px 13px 20px;font-size:.85rem}
   .ticker{padding:11px 14px}
   .hero .note{gap:14px;font-size:.65rem}
+}
+@media(max-width:480px){
+  .hero-in{padding:112px 0 88px}
+  .hero h1{font-size:clamp(2.5rem,11vw,3.6rem)}
+  .hero p{font-size:.95rem}
+  .nav{padding:8px 10px 8px 14px;gap:10px}
+  .brand b{font-size:1.45rem}
+  .brand small{font-size:.46rem;letter-spacing:.2em}
+  .moods{gap:14px}
+  .stage{height:400px}
+  .card{width:78vw;height:400px;margin-left:-39vw;transform:translateX(calc(var(--o)*95px)) rotateY(calc(var(--o)*-34deg)) translateZ(calc(var(--a)*-90px)) scale(calc(1 - var(--a)*.04))}
+  .bstage{height:450px}
+  .bcard{width:78vw;height:410px;margin-left:-39vw;transform:translateX(calc(var(--o)*95px)) rotateY(calc(var(--o)*-24deg)) translateZ(calc(var(--a)*-80px))}
+  .wrap{padding:0 4vw}
+  .head{gap:18px;margin-bottom:36px}
+  .head h2{font-size:clamp(1.9rem,8vw,2.6rem)}
+  .pdp-crumb{padding-top:96px}
+  .pdp-hero{gap:16px;padding-top:12px}
+  .pd-tiles{gap:8px}
+  .pdp-bar .btn{padding:9px 10px;font-size:.74rem}
+  .pdp-bar{gap:6px}
+}
+@media(max-width:360px){
+  .hero-in{padding:96px 0 72px}
+  .cta{flex-direction:column}
+  .cta .btn{width:100%;justify-content:center}
+  .card{width:84vw;height:380px;margin-left:-42vw;transform:translateX(calc(var(--o)*80px)) rotateY(calc(var(--o)*-30deg)) translateZ(calc(var(--a)*-80px))}
+  .bcard{width:84vw;height:390px;margin-left:-42vw;transform:translateX(calc(var(--o)*80px)) rotateY(calc(var(--o)*-22deg)) translateZ(calc(var(--a)*-70px))}
+  .moods{grid-template-columns:repeat(2,1fr)}
+  .pdp-bar .nm small{display:none}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
