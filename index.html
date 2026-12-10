@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nirvi · Kanchipuram Silk · PRSMC Digital Technologies</title>
+<meta name="description" content="Nirvi by PRSMC Digital Technologies. Handwoven Kanchipuram silk sarees and clothes. Order on WhatsApp 8108789081.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235c0714'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='19' fill='%23d8b06a' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --mar:#5c0714;--mar2:#870f24;--gold:#d8b06a;--gold2:#f0d49a;--ivory:#fbf6ec;--ink:#1c1214;--mut:#7a6669;
+  --wa:#25d366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font:16px/1.6 Jost,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.02;letter-spacing:-.01em}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 5vw}
+section{position:relative;padding:100px 0}
+.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.sub{color:var(--mut);max-width:520px;margin-top:14px}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:60;width:min(1240px,94vw);
+  display:flex;align-items:center;gap:26px;padding:12px 14px 12px 26px;border-radius:999px;
+  background:linear-gradient(180deg,rgba(92,7,20,.96),rgba(74,4,15,.97));
+  border:1px solid rgba(216,176,106,.45);box-shadow:0 18px 50px rgba(40,2,9,.35);color:#fff;backdrop-filter:blur(10px)}
+.brand{display:flex;flex-direction:column;line-height:1;flex:none;padding-right:24px;border-right:1px solid rgba(216,176,106,.35)}
+.brand b{font-family:"Cormorant Garamond",serif;font-size:2rem;font-weight:700;letter-spacing:.01em}
+.brand b span{color:var(--gold)}
+.brand small{font-size:.52rem;letter-spacing:.24em;color:#e8d3ae;margin-top:4px}
+.links{display:flex;gap:4px;align-items:center;flex:1}
+.links a{font-size:.86rem;padding:9px 15px;border-radius:999px;color:#f4e6cd;transition:.25s;white-space:nowrap}
+.links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.links a.on{background:var(--gold);color:var(--mar);font-weight:600}
+.tools{display:flex;align-items:center;gap:8px;flex:none}
+.ico{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(216,176,106,.4);color:#f4e6cd;transition:.25s}
+.ico:hover{background:rgba(255,255,255,.12);color:#fff}
+.ico svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}
+.bagcount{position:absolute;transform:translate(14px,-12px);background:var(--gold);color:var(--mar);font-size:.62rem;font-weight:600;min-width:17px;height:17px;border-radius:99px;display:grid;place-items:center;padding:0 4px}
+.store{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--mar);padding:11px 16px 11px 20px;border-radius:999px;font-size:.85rem;font-weight:600;white-space:nowrap}
+.store i{width:24px;height:24px;border-radius:50%;background:var(--mar);color:var(--gold);display:grid;place-items:center;font-style:normal;font-size:.8rem}
+.burger{display:none;width:42px;height:42px;border-radius:50%;border:1px solid rgba(216,176,106,.4);color:#fff;font-size:1.2rem}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0;color:#fff;overflow:hidden;background:#2a040c}
+.hero-bg{position:absolute;inset:-3%;z-index:0;will-change:transform}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;filter:brightness(1.16) saturate(1.05)}
+.hero-bg::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(24,2,7,.88) 0%,rgba(30,3,9,.6) 42%,rgba(34,4,10,.08) 72%),
+             linear-gradient(180deg,rgba(20,1,5,.45),transparent 32%,rgba(20,1,5,.75))}
+.hero-in{position:relative;z-index:2;width:min(1240px,92vw);margin:0 auto;padding:150px 0 130px}
+.hero .chip{display:inline-flex;gap:10px;align-items:center;font-size:.68rem;letter-spacing:.28em;padding:9px 18px;border-radius:999px;border:1px solid rgba(240,212,154,.45);background:rgba(30,3,9,.45);color:var(--gold2);backdrop-filter:blur(6px)}
+.hero .chip b{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.hero h1{font-size:clamp(3rem,8.6vw,7.2rem);margin:22px 0 20px;max-width:13ch;text-shadow:0 20px 60px rgba(0,0,0,.4)}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero p{max-width:44ch;color:#f0e1cf;font-weight:300;font-size:clamp(1rem,1.4vw,1.13rem)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 24px 15px 28px;border-radius:999px;font-weight:500;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s}
+.btn i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.8rem;transition:transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover i{transform:translateX(3px)}
+.btn.primary{background:var(--mar2);color:#fff;box-shadow:0 14px 34px rgba(92,7,20,.45),inset 0 0 0 1px rgba(240,212,154,.35)}
+.btn.primary i{background:#fff;color:var(--mar)}
+.btn.ghost{background:#fff;color:var(--mar)}
+.btn.ghost i{background:var(--mar);color:#fff}
+.btn.wa{background:var(--wa);color:#04351a;font-weight:600}
+.btn.wa i{background:#fff;color:#0a7a3c}
+.btn i svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.hero .note{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:#d9c3a5}
+.hero .note span{display:flex;gap:8px;align-items:center}
+.hero .note span::before{content:"";width:14px;height:1px;background:var(--gold)}
+
+/* ticker */
+.ticker{position:relative;z-index:3;display:flex;align-items:center;gap:16px;background:rgba(46,2,10,.9);border-top:1px solid rgba(216,176,106,.4);backdrop-filter:blur(10px);padding:13px 5vw;overflow:hidden}
+.ticker button{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font-size:.55rem;display:grid;place-items:center}
+.tk{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.tk-track{display:flex;width:max-content;animation:tk 40s linear infinite}
+.ticker.paused .tk-track{animation-play-state:paused}
+.tk-track span{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#e8d3ae;padding-right:34px;white-space:nowrap}
+.tk-track span b{color:var(--gold2);font-weight:600}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* ---------- section heads ---------- */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:52px;flex-wrap:wrap}
+.head h2{font-size:clamp(2.3rem,5vw,4rem);max-width:16ch}
+.head h2 em{font-style:italic;color:var(--mar2)}
+.head .side{max-width:330px;color:var(--mut);font-size:.95rem;text-align:right}
+.head .side b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+#rack{background:var(--ivory)}
+/* moods */
+#moods{background:#fff}
+.moods{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;align-items:end;perspective:1400px}
+.mcard{cursor:pointer;text-align:center;transition:transform .2s ease-out;transform-style:preserve-3d;background:none}
+.mcard img{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 24px rgba(60,4,14,.16));transition:filter .3s}
+.mcard span{display:block;margin-top:12px;min-height:2.6em;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:#6b5a5e;transition:color .3s}
+.mcard:hover img{filter:drop-shadow(0 26px 34px rgba(60,4,14,.28))}
+.mcard:hover span{color:var(--mar2)}
+@media(max-width:900px){.moods{grid-template-columns:repeat(3,1fr);gap:20px}}
+@media(max-width:620px){.moods{grid-template-columns:repeat(2,1fr);gap:22px}.mcard span{font-size:.58rem}}
+
+/* ---------- 3D coverflow ---------- */
+.stage{position:relative;height:540px;perspective:1600px;perspective-origin:50% 40%;touch-action:pan-y}
+.flow{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:50% 100%;transform:rotateX(calc(var(--s3,0)*-7deg)) translateY(calc(var(--s3,0)*-18px));will-change:transform}
+.card{position:absolute;left:50%;top:0;width:min(70vw,300px);height:490px;margin-left:calc(min(70vw,300px) / -2);
+  border-radius:22px;overflow:hidden;cursor:pointer;background:#2a040c;
+  transform:translateX(calc(var(--o)*195px)) rotateY(calc(var(--o)*-40deg)) translateZ(calc(var(--a)*-150px)) scale(calc(1 - var(--a)*.03));
+  opacity:calc(1 - var(--a)*.28);z-index:calc(30 - var(--a));
+  transition:transform .7s cubic-bezier(.19,1,.22,1),opacity .7s,box-shadow .5s;
+  box-shadow:0 30px 70px rgba(60,4,14,.28)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(24,2,8,.92));pointer-events:none}
+.card img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.card .meta{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px;color:#fff}
+.card .meta small{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2)}
+.card .meta h3{font-size:1.5rem;margin:6px 0 2px}
+.card .meta b{font-weight:500;color:var(--gold2);font-size:1.05rem}
+.card .view{position:absolute;top:16px;left:16px;z-index:2;background:rgba(255,255,255,.94);color:var(--mar);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;padding:7px 12px;border-radius:99px;opacity:0;transform:translateY(-6px);transition:.3s}
+.card .meta{transition:opacity .4s}
+.card:not(.on) .meta{opacity:0}
+.card.on{cursor:zoom-in;box-shadow:0 40px 90px rgba(60,4,14,.4)}
+.card.on .view{opacity:1;transform:none}
+.card .view:hover{background:#fff}
+.stage-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:6px}
+.stage-nav .ar{width:48px;height:48px;border-radius:50%;border:1px solid rgba(92,7,20,.25);display:grid;place-items:center;font-size:1.1rem;color:var(--mar);transition:.25s}
+.stage-nav .ar:hover{background:var(--mar);color:#fff;border-color:var(--mar)}
+.stage-nav .mid{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);min-width:180px;text-align:center}
+
+/* ---------- looks / tilt ---------- */
+.looks{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.tilt{position:relative;border-radius:24px;overflow:hidden;background:#fff;border:1px solid #eadfcc;transform-style:preserve-3d;transition:transform .18s ease-out;box-shadow:0 24px 60px rgba(60,4,14,.18)}
+.tilt .media{position:relative;aspect-ratio:3/3.9;overflow:hidden;background:#fff}
+.tilt img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;transition:transform .6s cubic-bezier(.19,1,.22,1)}
+.tilt:hover img{transform:scale(1.05)}
+.tilt .glow{position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,240,210,.35),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tilt:hover .glow{opacity:1}
+.tilt .info{padding:22px 24px 24px;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:14px;transform:translateZ(30px)}
+.tilt .info h3{font-size:1.45rem}
+.tilt .info small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+.tilt .wa-mini{flex:none;width:46px;height:46px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.4)}
+.tilt .wa-mini svg{width:22px;height:22px;fill:#fff}
+.mini2{display:flex;gap:8px;flex:none}
+.tilt .bag-mini{background:var(--mar);color:#fff;font-size:1.35rem;line-height:1;font-family:Jost,sans-serif;box-shadow:0 10px 24px rgba(92,7,20,.35)}
+
+/* ---------- weave ---------- */
+#weave{background:radial-gradient(120% 90% at 50% 0%,#6d0a1b,#3b0410 60%,#21020a);color:#fff;overflow:hidden}
+#weave .head .side{color:#d9c3a5}
+#weave .head h2 em{color:var(--gold2)}
+.weave-box{position:relative;height:520px;border-radius:26px;overflow:hidden;border:1px solid rgba(216,176,106,.35);background:radial-gradient(70% 100% at 50% 50%,rgba(216,176,106,.16),transparent 70%)}
+.weave-box canvas{width:100%;height:100%;display:block}
+.weave-panel{position:absolute;left:22px;bottom:22px;right:22px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.sw{width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.35);transition:.25s}
+.sw:hover{transform:translateY(-4px)}
+.sw.on{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(216,176,106,.35)}
+.weave-panel .txt small{display:block;font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}
+.weave-panel .txt b{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600}
+.weave-panel .txt span{display:block;font-size:.8rem;color:#d9c3a5;margin-top:2px}
+#weave .btn.primary{background:var(--gold);color:var(--mar)}
+#weave .btn.primary i{background:var(--mar);color:var(--gold)}
+
+/* ---------- bridal ---------- */
+#bridal{background:#fff;overflow:hidden}
+.bstage{position:relative;height:590px;perspective:1700px;perspective-origin:50% 35%}
+.bcard{position:absolute;left:50%;top:12px;width:min(74vw,290px);height:500px;margin-left:calc(min(74vw,290px) / -2);
+  border-radius:999px 999px 20px 20px;overflow:hidden;cursor:pointer;
+  transform:translateX(calc(var(--o)*215px)) rotateY(calc(var(--o)*-36deg)) translateZ(calc(var(--a)*-140px)) rotateX(calc(var(--s3,0)*-8deg));
+  opacity:calc(1 - var(--a)*.3);z-index:calc(30 - var(--a));
+  transition:transform .7s cubic-bezier(.19,1,.22,1),opacity .7s,box-shadow .5s;
+  box-shadow:0 34px 70px rgba(60,4,14,.24);background:#2a040c}
+.bcard::before{content:"";position:absolute;inset:0;z-index:2;border:2px solid transparent;border-radius:inherit;transition:.4s;pointer-events:none}
+.bcard.on::before{border-color:var(--gold)}
+.bcard img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.bcard .tag{position:absolute;z-index:3;top:16%;left:12px;background:var(--gold);color:var(--mar);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;border-radius:99px;font-weight:600}
+.bcard .cap{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:20px;color:#fff;background:linear-gradient(transparent,rgba(24,2,8,.92))}
+.bcard .cap h3{font-size:1.35rem}
+.bcard .cap b{color:var(--gold2);font-weight:500;font-size:.95rem}
+.bridal-side{text-align:center;margin-top:18px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.bridal-side h3{font-size:1.9rem}
+.bridal-side p{color:var(--mut);font-size:.9rem;max-width:460px}
+.bridal-side .cta{justify-content:center;margin-top:12px}
+
+/* ---------- visit / footer ---------- */
+#visit{background:linear-gradient(180deg,#fff,var(--ivory))}
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:stretch}
+.visit-card{background:#fff;border:1px solid #eadfcc;border-radius:26px;padding:40px}
+.visit-card h2{font-size:clamp(2rem,3.6vw,3rem)}
+.visit-card p{color:var(--mut);margin-top:14px;max-width:44ch}
+.rows{margin-top:26px;display:grid;gap:14px}
+.rows a,.rows div{display:flex;gap:14px;align-items:center;border-top:1px solid #f0e6d6;padding-top:14px;font-size:.95rem}
+.rows b{flex:none;width:104px;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);font-weight:500}
+.visit-card .cta{margin-top:26px}
+.hero-fig{position:relative;border-radius:26px;overflow:hidden;min-height:380px;background:#2a040c}
+.hero-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-fig .quote{position:absolute;inset:auto 26px 26px 26px;color:#fff;font-family:"Cormorant Garamond",serif;font-size:1.6rem;line-height:1.15;text-shadow:0 10px 30px rgba(0,0,0,.6)}
+.hero-fig::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(24,2,8,.8))}
+footer{background:#21020a;color:#d9c3a5;padding:60px 0 34px}
+.fgrid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+.fbrand b{font-family:"Cormorant Garamond",serif;font-size:2.2rem;color:#fff}
+.fbrand small{display:block;font-size:.55rem;letter-spacing:.28em;margin-top:4px;color:var(--gold2)}
+.fbrand p{margin-top:18px;max-width:34ch;font-size:.9rem;font-weight:300}
+.fcols{display:flex;gap:60px;flex-wrap:wrap}
+.fcols h4{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;font-weight:500}
+.fcols a{display:block;font-size:.9rem;padding:5px 0;opacity:.85}
+.fcols a:hover{opacity:1;color:var(--gold2)}
+.fbot{border-top:1px solid rgba(216,176,106,.2);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem}
+.fbot a{color:var(--gold2);border-bottom:1px solid rgba(216,176,106,.4)}
+@media(min-width:621px){.fbot{padding-right:215px}}
+
+/* floating whatsapp */
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--wa);color:#04351a;padding:12px 20px 12px 14px;border-radius:999px;font-weight:600;font-size:.9rem;box-shadow:0 16px 40px rgba(0,0,0,.28);transition:transform .25s}
+.fab:hover{transform:translateY(-3px)}
+.fab svg{width:22px;height:22px;fill:#04351a}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(24,2,8,.6);backdrop-filter:blur(12px)}
+.modal.open{display:flex}
+.sheet{width:min(940px,100%);max-height:92vh;overflow:auto;background:#fff;border-radius:24px;display:grid;grid-template-columns:.85fr 1fr;position:relative;animation:pop .35s cubic-bezier(.19,1,.22,1)}
+@keyframes pop{from{transform:translateY(16px) scale(.98);opacity:0}}
+.sheet .pic{background:#2a040c;min-height:100%}
+.sheet .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;min-height:420px}
+.sheet .body{padding:40px 38px}
+.sheet .body small{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
+.sheet h3{font-size:2.3rem;margin:8px 0 6px}
+.sheet .price{font-size:1.5rem;font-weight:500;color:var(--mar2)}
+.sheet .body p{color:var(--mut);margin-top:14px;font-size:.95rem}
+.sizes{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.sizes button{padding:9px 16px;border-radius:99px;border:1px solid #e2d6c2;font-size:.82rem;transition:.2s}
+.sizes button.on{background:var(--mar);color:#fff;border-color:var(--mar)}
+.sheet .note{margin-top:18px;font-size:.82rem;color:var(--mut);display:flex;gap:8px;align-items:flex-start}
+.sheet .note svg{flex:none;width:16px;height:16px;fill:none;stroke:var(--wa);stroke-width:2;margin-top:3px}
+.sheet .wa-order{margin-top:18px;width:100%;justify-content:space-between;padding:16px 18px 16px 24px}
+.mact{display:flex;gap:10px;margin-top:18px}
+.mact .btn{flex:1;justify-content:center;padding:14px 14px;font-size:.9rem}
+.close{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:50%;background:#fff;color:var(--mar);box-shadow:0 6px 20px rgba(0,0,0,.18);font-size:1rem}
+.sheet .enq{display:block;text-align:center;margin-top:14px;font-size:.85rem;color:var(--mut);text-decoration:underline}
+
+/* scroll progress + 3D on scroll */
+.prog{position:fixed;top:0;left:0;height:4px;width:0;z-index:85;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--mar2));pointer-events:none;box-shadow:0 0 14px rgba(216,176,106,.85)}
+.nav{transition:top .3s,padding .3s}
+.nav.scrolled{top:8px;padding-top:8px;padding-bottom:8px}
+[data-s3]{--s3:0}
+.looks{transform:translateY(calc(var(--s3,0)*34px));will-change:transform}
+.moods{transform:translateY(calc(var(--s3,0)*48px));will-change:transform}
+#weave .wrap{perspective:1500px}
+#weave .weave-box{transform:rotateX(calc(var(--s3,0)*-9deg)) translateY(calc(var(--s3,0)*22px));transform-origin:50% 100%;will-change:transform}
+/* toast */
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,14px);z-index:89;background:var(--mar);color:#fff;border:1px solid rgba(216,176,106,.5);border-radius:999px;padding:11px 20px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 16px 40px rgba(40,2,9,.4);max-width:88vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+/* bag drawer */
+.scrim{position:fixed;inset:0;z-index:86;background:rgba(24,2,8,.55);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:.35s}
+.scrim.on{opacity:1;pointer-events:auto}
+.cart{position:fixed;top:0;right:0;bottom:0;z-index:87;width:min(440px,100%);background:#fff;display:flex;flex-direction:column;transform:translateX(103%);transition:transform .5s cubic-bezier(.19,1,.22,1);box-shadow:-30px 0 80px rgba(40,2,9,.28)}
+.cart.open{transform:none}
+.cart-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 22px;border-bottom:1px solid #efe4d4;background:linear-gradient(180deg,#fff,#fdf8ef)}
+.cart-h small{font-size:.6rem;letter-spacing:.26em;color:var(--gold);font-weight:500}
+.cart-h h3{font-size:1.6rem;line-height:1.1}
+.x{width:38px;height:38px;border-radius:50%;background:var(--ivory);color:var(--mar);font-size:1.1rem;display:grid;place-items:center;border:1px solid #eee1cf;flex:none}
+.cart-lines{flex:1;overflow:auto;padding:4px 22px}
+.cart-empty{padding:54px 0;text-align:center;color:var(--mut)}
+.cart-empty b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.7rem;color:var(--ink)}
+.cart-empty p{font-size:.9rem;margin:8px 0 18px}
+.cline{display:grid;grid-template-columns:64px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid #f2e9da}
+.cline img{width:64px;height:84px;object-fit:cover;border-radius:10px;background:#f7efe2}
+.cthumb{width:64px;height:84px;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.cinfo b{font-family:"Cormorant Garamond",serif;font-size:1.12rem;font-weight:600;display:block;line-height:1.15}
+.cinfo small{color:var(--mut);font-size:.74rem;display:block;margin:3px 0 8px}
+.qty{display:inline-flex;align-items:center;border:1px solid #e6dac6;border-radius:999px;overflow:hidden}
+.qty button{width:28px;height:27px;color:var(--mar);font-size:.95rem}
+.qty span{min-width:22px;text-align:center;font-size:.82rem}
+.cend{text-align:right;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end}
+.cend b{font-weight:500;font-size:.95rem;white-space:nowrap}
+.rm{font-size:.7rem;color:var(--mut);text-decoration:underline}
+.cart-foot{border-top:1px solid #efe4d4;padding:14px 22px 18px;background:#fdf9f1}
+.tot{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;padding:3px 0}
+.tot b{font-weight:500}
+.tot.small{color:var(--mut);font-size:.8rem}
+.bill{margin:10px 0 12px;border:1px solid #e9dcc6;border-radius:14px;background:#fff}
+.bill summary{cursor:pointer;padding:11px 14px;font-size:.82rem;color:var(--mar);font-weight:500}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px 14px}
+.fields label{font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);display:grid;gap:4px}
+.fields .full{grid-column:1/-1}
+.fields input,.fields select,.fields textarea{font:inherit;font-size:.86rem;padding:9px 10px;border:1px solid #e6dac6;border-radius:9px;background:#fffdf8;color:var(--ink);width:100%;text-transform:none;letter-spacing:0}
+.wfull{width:100%;justify-content:center;margin-bottom:8px;padding:14px 18px}
+.cart-foot .fine{font-size:.7rem;color:var(--mut);text-align:center;margin-top:4px;line-height:1.5}
+/* invoice */
+.invmod{align-items:flex-start;overflow:auto;padding:24px 16px}
+.inv{width:min(900px,100%);background:#fff;border-radius:16px;position:relative;padding:16px 14px 24px;box-shadow:0 30px 80px rgba(20,1,5,.35)}
+.inv:focus{outline:none}
+.inv.sent .inv-doc{display:none}
+.inv.sent .inv-actions .btn{display:none}
+.sent{padding:26px 18px 30px;text-align:center}
+.sent[hidden]{display:none}
+.sent-tick{width:62px;height:62px;margin:0 auto 14px;border-radius:50%;background:#e8f7ee;display:grid;place-items:center}
+.sent-tick svg{width:30px;height:30px;fill:none;stroke:#0a7a3c;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sent h3{font-family:"Cormorant Garamond",serif;font-size:1.85rem;color:var(--mar);line-height:1.15}
+.sent p{font-size:.9rem;color:var(--mut);margin:6px auto 18px;max-width:36ch;line-height:1.55}
+.sent-rows{max-width:360px;margin:0 auto 16px;border:1px solid #e9dcc6;border-radius:12px;background:#fdf9f1;text-align:left}
+.sent-rows div{display:flex;justify-content:space-between;gap:12px;padding:11px 14px;font-size:.88rem}
+.sent-rows div+div{border-top:1px dashed #e3d5bd}
+.sent-rows span{color:var(--mut)}
+.sent-copy{display:inline-block;font-size:.84rem;color:var(--mar);text-decoration:underline;margin-bottom:16px}
+.sent-act{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.sent-act .btn{padding:12px 18px;font-size:.84rem}
+@media(max-width:620px){.inv-tbl{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .inv-tbl th:nth-child(5),.inv-tbl td:nth-child(5),.inv-tbl th:nth-child(6),.inv-tbl td:nth-child(6),.inv-tbl th:nth-child(7),.inv-tbl td:nth-child(7),.inv-tbl th:nth-child(8),.inv-tbl td:nth-child(8),.inv-tbl th:nth-child(9),.inv-tbl td:nth-child(9){display:none}
+  .inv-tbl th,.inv-tbl td{padding-left:3px;padding-right:3px}
+  .inv-tbl{font-size:.64rem}}
+.inv-actions{display:flex;gap:8px;justify-content:flex-end;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.inv-actions .btn{padding:10px 15px;font-size:.83rem}
+.inv-actions .close{position:static;box-shadow:none;background:var(--ivory);border:1px solid #eee1cf;line-height:1}
+.inv-doc{border:1px solid #e8dbc4;border-radius:10px;padding:24px 22px;color:#231417}
+.inv-top{display:flex;justify-content:space-between;gap:20px;border-bottom:2px solid var(--mar);padding-bottom:14px;flex-wrap:wrap}
+.inv-logo{font-family:"Cormorant Garamond",serif;font-size:2rem;line-height:1;color:var(--mar)}
+.inv-logo span{color:var(--gold)}
+.inv-top small{font-size:.55rem;letter-spacing:.22em;display:block;margin:4px 0 8px;color:#7a6669}
+.inv-top p{font-size:.78rem;color:#5b4a4d;line-height:1.55}
+.inv-ttl{text-align:right}
+.inv-ttl h3{font-family:Jost,sans-serif;font-size:1.1rem;letter-spacing:.22em;color:var(--mar);font-weight:600}
+.inv-ttl p{font-size:.78rem;margin-top:4px}
+.inv-ttl b{font-weight:600}
+.inv-bill{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid #ece0cc;flex-wrap:wrap}
+.inv-bill small{font-size:.55rem;letter-spacing:.2em;color:#8a767a;display:block;margin-bottom:5px}
+.inv-bill div{font-size:.82rem;line-height:1.6}
+.inv-tbl{width:100%;border-collapse:collapse;margin-top:12px;font-size:.76rem}
+.inv-tbl th{background:#faf4e8;text-align:left;padding:8px 6px;font-weight:600;font-size:.58rem;letter-spacing:.05em;text-transform:uppercase;color:#5b4a4d;border-bottom:1px solid #e3d5bd}
+.inv-tbl td{padding:9px 6px;border-bottom:1px solid #f3ebdd;vertical-align:top}
+.inv-tbl td small{display:block;color:#8a767a;font-size:.68rem}
+.inv-tbl td:nth-child(n+4),.inv-tbl th:nth-child(n+4){text-align:right;white-space:nowrap}
+.inv-sum{margin-left:auto;width:min(330px,100%);margin-top:14px;font-size:.82rem}
+.inv-sum div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed #eadfcb}
+.inv-sum .gt{border:0;border-top:2px solid var(--mar);margin-top:6px;padding-top:8px;font-size:1rem;font-weight:600;color:var(--mar);font-family:Jost,sans-serif}
+.inv-word{margin-top:14px;font-size:.78rem;background:#faf4e8;border-radius:8px;padding:10px 12px;line-height:1.5}
+.inv-sign{display:flex;justify-content:space-between;gap:20px;margin-top:26px;font-size:.68rem;color:#6b5a5e}
+.inv-sign .sg{text-align:center;font-size:.72rem;color:var(--ink);flex:none}
+@media(max-width:700px){.inv-tbl{font-size:.66rem}.inv-tbl th:nth-child(3),.inv-tbl td:nth-child(3){display:none}.inv-doc{padding:16px 12px}}
+@media print{
+  body.printing>*{display:none!important}
+  body.printing #invModal{display:block!important;position:static;padding:0;background:#fff;backdrop-filter:none;overflow:visible}
+  body.printing #invModal .inv{box-shadow:none;padding:0;max-width:none;border-radius:0}
+  body.printing .inv-actions{display:none!important}
+  body.printing .sent{display:none!important}
+  body.printing .inv.sent .inv-doc{display:block!important}
+  body.printing .inv-doc{border:0;padding:0}
+  @page{margin:12mm}
+}
+
+/* ---------- page-wide scroll motion ---------- */
+.fade{opacity:0;transition:opacity 1s ease}
+.fade.in{opacity:1}
+.hero-in{will-change:transform}
+.mcard:nth-child(1){--m:22}.mcard:nth-child(2){--m:-16}.mcard:nth-child(3){--m:28}
+.mcard:nth-child(4){--m:-22}.mcard:nth-child(5){--m:14}.mcard:nth-child(6){--m:-28}
+.mcard img{transform:translateY(calc(var(--s3,0)*var(--m,0)*1px));will-change:transform}
+.tilt:nth-child(1){--sp:1}.tilt:nth-child(2){--sp:-.7}.tilt:nth-child(3){--sp:1.3}
+.tilt .media img{transform:translateY(calc(var(--s3,0)*var(--sp,1)*12px)) scale(1.02);will-change:transform}
+.tilt:hover .media img{transform:translateY(calc(var(--s3,0)*var(--sp,1)*12px)) scale(1.07)}
+#bridal .bridal-side{transform:translateY(calc(var(--s3,0)*-18px))}
+.hero-fig img{transform:translateY(calc(var(--s3,0)*-20px)) scale(1.12);will-change:transform}
+
+/* ---------- saree detail page ---------- */
+.pdp{background:#fff}
+body.on-pdp .fab{display:none}
+.pdp-crumb{padding-top:122px;font-size:.76rem;letter-spacing:.04em;color:var(--mut);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pdp-crumb a{text-decoration:underline;text-underline-offset:3px}
+.pdp-crumb a:hover{color:var(--mar)}
+.pdp-crumb i{font-style:normal;opacity:.5}
+.pdp-crumb span{color:var(--ink)}
+.pdp-hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:54px;padding-top:28px;padding-bottom:76px;align-items:start}
+.pdp-gal{position:sticky;top:108px}
+.pdp-shot{position:relative;border-radius:26px;overflow:hidden;background:#f6ecdc;aspect-ratio:4/5;box-shadow:0 34px 70px rgba(60,4,14,.16)}
+.pdp-shot img{width:100%;height:100%;object-fit:cover;transform:translateY(calc(var(--s3,0)*-18px)) scale(var(--z,1));transform-origin:var(--ox,50%) var(--oy,50%);transition:object-position .55s,transform .7s cubic-bezier(.19,1,.22,1);will-change:transform}
+.pd-label{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);color:var(--mar);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;padding:8px 13px;border-radius:99px;font-weight:600}
+.pd-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.pd-thumbs button{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;border:2px solid transparent;background:#f6ecdc;transition:.25s}
+.pd-thumbs button img{width:100%;height:100%;object-fit:cover;transform:scale(1.35)}
+.pd-thumbs button.on{border-color:var(--mar)}
+.pd-thumbs button:hover{transform:translateY(-2px)}
+.pd-hint{font-size:.74rem;color:var(--mut);margin-top:12px;line-height:1.5}
+.pdp-info{padding-top:6px}
+.pd-tag{display:inline-block;margin-left:8px;background:var(--gold);color:var(--mar);font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;border-radius:99px;font-weight:600;vertical-align:2px}
+.pdp-info h1{font-size:clamp(2.2rem,4.2vw,3.5rem);margin:16px 0 8px}
+.pdp-price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.pdp-price b{font-size:1.95rem;font-weight:500;color:var(--mar2)}
+.pdp-price small{font-size:.76rem;color:var(--mut);letter-spacing:.04em}
+.pdp-intro{color:var(--mut);margin-top:16px;max-width:48ch}
+.pd-facts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:22px 0 4px}
+.pd-facts div{display:flex;gap:9px;align-items:center;font-size:.8rem;border:1px solid #efe4d2;background:#fdf9f1;border-radius:12px;padding:10px 12px;line-height:1.3}
+.pd-facts svg{flex:none;width:16px;height:16px;fill:none;stroke:var(--gold);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pdp-info .sizes{margin-top:20px}
+.pdp-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pdp-act .btn{flex:1;justify-content:center;min-width:180px}
+.pdp-acc{margin-top:26px;border-top:1px solid #eee1cf}
+.pdp-acc details{border-bottom:1px solid #eee1cf}
+.pdp-acc summary{cursor:pointer;padding:15px 0;font-size:.92rem;font-weight:500;display:flex;justify-content:space-between;align-items:center;list-style:none}
+.pdp-acc summary::-webkit-details-marker{display:none}
+.pdp-acc summary::after{content:"+";color:var(--gold);font-size:1.2rem;line-height:1}
+.pdp-acc details[open] summary::after{content:"\2013"}
+.pdp-acc .in{padding:0 0 20px;color:var(--mut);font-size:.9rem}
+.pdp-acc .in p+p{margin-top:10px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#eee1cf;border:1px solid #eee1cf;border-radius:12px;overflow:hidden}
+.spec div{background:#fff;padding:10px 12px}
+.spec small{display:block;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.spec b{font-weight:500;font-size:.85rem}
+.pdp-band{background:var(--ivory);padding:80px 0}
+.pd-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pd-tile{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/4;background:#e9dcc6}
+.pd-tile img{width:100%;height:100%;object-fit:cover;transform:translateY(calc(var(--s3,0)*var(--sp,1)*26px)) scale(var(--z,1.14));transform-origin:var(--ox,50%) var(--oy,50%);will-change:transform}
+.pd-tile span{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:var(--mar);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;padding:7px 11px;border-radius:99px;font-weight:600}
+.pdp-story{padding:92px 0}
+.pd-story{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:center}
+.pd-story figure{border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#f6ecdc;box-shadow:0 30px 60px rgba(60,4,14,.16)}
+.pd-story img{width:100%;height:100%;object-fit:cover;transform:translateY(calc(var(--s3,0)*-24px)) scale(1.16);will-change:transform}
+.pd-story h2{font-size:clamp(2rem,3.8vw,3.1rem);max-width:18ch}
+.pd-story h2 em{font-style:italic;color:var(--mar2)}
+.pd-story p{color:var(--mut);margin-top:14px;max-width:48ch}
+.pd-nums{display:flex;gap:34px;margin-top:28px;flex-wrap:wrap}
+.pd-nums b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.9rem;color:var(--mar);line-height:1}
+.pd-nums small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.pdp-more{padding:0 0 100px}
+.pd-rel{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pd-card{display:block;border-radius:20px;overflow:hidden;background:#fff;border:1px solid #eadfcc;transition:transform .3s,box-shadow .3s}
+.pd-card:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(60,4,14,.16)}
+.pd-card .im{overflow:hidden}
+.pd-card img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s cubic-bezier(.19,1,.22,1)}
+.pd-card:hover img{transform:scale(1.05)}
+.pd-card div{padding:15px 17px 18px}
+.pd-card small{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.pd-card b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.22rem;margin-top:3px;line-height:1.15}
+.pd-card span{color:var(--mar2);font-size:.88rem}
+.pdp-bar{position:fixed;left:0;right:0;bottom:0;z-index:75;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-top:1px solid #eadfcc;padding:10px 5vw calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px;transform:translateY(112%);transition:transform .4s cubic-bezier(.19,1,.22,1);box-shadow:0 -12px 34px rgba(40,2,9,.1)}
+.pdp-bar.on{transform:none}
+.pdp-bar .nm{flex:1;min-width:0}
+.pdp-bar .nm b{display:block;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pdp-bar .nm small{font-size:.78rem;color:var(--mut)}
+.pdp-bar .btn{padding:11px 16px;font-size:.82rem;flex:none}
+.pdp-bar .btn i{display:none}
+@media(max-width:900px){
+  .pdp-hero{grid-template-columns:1fr;gap:24px;padding-top:20px}
+  .pdp-gal{position:static}
+  .pd-story{grid-template-columns:1fr;gap:26px}
+  .pd-story figure{aspect-ratio:4/3}
+  .pd-tiles{grid-template-columns:1fr 1fr}
+  .pd-tile:first-child{grid-column:1/-1;aspect-ratio:16/10}
+}
+@media(max-width:620px){
+  .pdp-crumb{padding-top:104px;font-size:.7rem}
+  .pd-tiles{grid-template-columns:1fr}
+  .pd-tile,.pd-tile:first-child{aspect-ratio:4/3}
+  .pd-rel{grid-template-columns:1fr 1fr}
+  .pd-facts{grid-template-columns:1fr}
+  .pdp-bar .nm small{display:none}
+  .pdp-bar .btn{padding:10px 12px;font-size:.78rem}
+  .pdp-bar{gap:8px}
+  .pdp-band{padding:60px 0}
+  .pdp-story{padding:66px 0}
+  .pdp-more{padding-bottom:80px}
+}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.19,1,.22,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1080px){
+  .links a{padding:9px 10px;font-size:.8rem}
+  .brand{padding-right:14px}
+}
+@media(max-width:900px){
+  .links,.brand{border:0}
+  .links{display:none;position:absolute;top:78px;left:0;right:0;flex-direction:column;align-items:flex-start;background:rgba(74,4,15,.98);border:1px solid rgba(216,176,106,.35);border-radius:22px;padding:14px}
+  .links.open{display:flex}
+  .burger{display:grid;place-items:center;margin-left:auto}
+  .nav{gap:12px;padding:10px 12px 10px 18px;border-radius:22px}
+  .brand b{font-size:1.6rem}
+  .tools{display:flex;gap:0}
+  .tools .ico[href],.store{display:none}
+  .burger{margin-left:auto}
+  .looks{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1fr}
+  .hero-in{padding:140px 0 110px}
+  .stage{height:470px}
+  .card{height:420px}
+  .bstage{height:510px}
+  .bcard{height:430px}
+  .sheet{grid-template-columns:1fr}
+  .sheet .pic img{min-height:320px;height:320px}
+  .sheet .body{padding:28px}
+}
+@media(max-width:620px){
+  section{padding:74px 0}
+  .looks{grid-template-columns:1fr}
+  .head .side{text-align:left}
+  .stage{height:430px}
+  .card{width:74vw;height:390px;margin-left:-37vw;transform:translateX(calc(var(--o)*120px)) rotateY(calc(var(--o)*-30deg)) translateZ(calc(var(--a)*-70px))}
+  .bstage{height:480px}
+  .bcard{width:72vw;height:400px;margin-left:-36vw;transform:translateX(calc(var(--o)*120px)) rotateY(calc(var(--o)*-26deg)) translateZ(calc(var(--a)*-70px))}
+  .weave-box{height:420px}
+  .fab span{display:none}
+  .fab{padding:14px;border-radius:50%}
+  .bridal-side .cta{gap:8px;flex-wrap:wrap}
+  .bridal-side .btn{padding:13px 16px 13px 20px;font-size:.85rem}
+  .ticker{padding:11px 14px}
+  .hero .note{gap:14px;font-size:.65rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .tk-track{animation:none!important}
+}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#home" aria-label="Nirvi home"><b>Nirvi<span>.</span></b><small>PRSMC DIGITAL TECHNOLOGIES</small></a>
+  <div class="links" id="links">
+    <a href="#home" class="on">Home</a>
+    <a href="#rack">The Rack</a>
+    <a href="#looks">Try the Look</a>
+    <a href="#weave">The Weave</a>
+    <a href="#bridal">Bridal</a>
+    <a href="#visit">Visit the Store</a>
+  </div>
+  <div class="tools">
+    <a class="ico" href="#rack" aria-label="Search the rack" title="Search the rack">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+    </a>
+    <button class="ico" id="bagBtn" type="button" aria-label="Open bag" title="Bag" style="position:relative">
+      <svg viewBox="0 0 24 24"><path d="M6 8h12l1 13H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="bagcount" id="bag" data-bagcount>0</span>
+    </button>
+    <a class="store" id="storeTop" href="#visit">Visit the Store <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+</nav>
+
+<div id="siteView">
+<section class="hero" id="home">
+  <div class="hero-bg" id="heroBg"><img src="assets/hero.jpg" alt="Nirvi Kanchipuram silk showroom with gold-lit shelves of sarees"></div>
+  <div class="hero-in">
+    <span class="chip"><b></b> KANCHIPURAM &middot; PURE ZARI &middot; HANDWOVEN SILK</span>
+    <h1>Woven for the <em>Divine.</em></h1>
+    <p>Nirvi brings the temple looms of Kanchipuram home. Kanjivaram silk in heritage colours, bordered in real zari and finished by hand.</p>
+    <div class="cta">
+      <a class="btn primary" href="#looks">Try the Look <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
+      <a class="btn ghost" href="#rack">Browse the Rack <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
+    </div>
+    <div class="note"><span>Pure zari</span><span>Handwoven</span><span>WhatsApp order</span></div>
+  </div>
+  <div class="ticker" id="ticker">
+    <button id="tkBtn" aria-label="Pause ticker">&#10074;&#10074;</button>
+    <div class="tk"><div class="tk-track" id="tkTrack"></div></div>
+  </div>
+</section>
+
+<section id="moods">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="eyebrow">The Archive</span>
+        <h2 style="margin-top:14px">Six Moods. <em>Timeless Drapes</em></h2>
+      </div>
+      <div class="side"><b>Woven by hand, worn for a lifetime</b>Six silk stories, from quiet mornings to festive evenings. Move your cursor over a window, then tap it to order.</div>
+    </div>
+    <div class="moods fade" id="moodsGrid"></div>
+  </div>
+</section>
+
+<section id="rack">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="eyebrow">The Rack</span>
+        <h2 style="margin-top:14px">Every silk, <em>on the rail.</em></h2>
+      </div>
+      <div class="side"><b>Eight handpicked pieces</b>Drag, swipe or use the arrows. Tap the centre saree to open its full page: pallu, border, care and delivery.</div>
+    </div>
+    <div class="stage fade" id="rackStage" tabindex="0" aria-label="Saree rack, use left and right arrow keys">
+      <div class="flow" id="rackFlow"></div>
+    </div>
+    <div class="stage-nav">
+      <button class="ar" id="rackPrev" aria-label="Previous saree">&larr;</button>
+      <span class="mid" id="rackName">&nbsp;</span>
+      <button class="ar" id="rackNext" aria-label="Next saree">&rarr;</button>
+    </div>
+  </div>
+</section>
+
+<section id="looks">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="eyebrow">Try the Look</span>
+        <h2 style="margin-top:14px">Styled head <em>to toe.</em></h2>
+      </div>
+      <div class="side"><b>Move your cursor over a look</b>Each card tilts in 3D. Tap a card to open the full saree page.</div>
+    </div>
+    <div class="looks fade" id="looksGrid"></div>
+  </div>
+</section>
+
+<section id="weave">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="eyebrow">The Weave</span>
+        <h2 style="margin-top:14px">Three silks, <em>one weave.</em></h2>
+      </div>
+      <div class="side"><b>Move your cursor</b>Twist the living threads. Pick a colour to recolour the weave.</div>
+    </div>
+    <div class="weave-box rv" id="weaveBox">
+      <canvas id="cv"></canvas>
+      <div class="weave-panel">
+        <div class="swatches" id="swatches" aria-label="Silk colours"></div>
+        <div class="txt">
+          <small>Selected silk</small>
+          <b id="wn">Magenta Shot Silk</b>
+          <span id="wp">&#8377;22,140 &middot; handwoven to order</span>
+        </div>
+        <button class="btn primary" id="weaveAdd" type="button">Add to bag <i>+</i></button>
+        <a class="btn ghost" id="weaveWa" href="#" style="background:rgba(255,255,255,.14);color:#fff">WhatsApp <i style="background:#fff;color:var(--mar)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bridal">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="eyebrow">Bridal</span>
+        <h2 style="margin-top:14px">For the muhurtham <em>and every vow after.</em></h2>
+      </div>
+      <div class="side"><b>Five bridal Kanjivarams</b>Arch-topped cards on a 3D curve. Tap the centre to open the bridal page.</div>
+    </div>
+    <div class="bstage fade" id="bStage"></div>
+    <div class="bridal-side rv">
+      <h3 id="bName">&nbsp;</h3>
+      <p id="bDesc">&nbsp;</p>
+      <div class="cta">
+        <button class="ar" id="bPrev" aria-label="Previous bridal saree" style="width:48px;height:48px;border-radius:50%;border:1px solid rgba(92,7,20,.25);font-size:1.1rem;color:var(--mar)">&larr;</button>
+        <button class="btn primary" id="bAdd" type="button" style="background:var(--mar);color:#fff">Add to bag <i style="background:#fff;color:var(--mar)">+</i></button>
+        <a class="btn wa" id="bWa" href="#">WhatsApp <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
+        <button class="ar" id="bNext" aria-label="Next bridal saree" style="width:48px;height:48px;border-radius:50%;border:1px solid rgba(92,7,20,.25);font-size:1.1rem;color:var(--mar)">&rarr;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div class="visit-card rv">
+        <span class="eyebrow">Visit the Store</span>
+        <h2 style="margin-top:14px">Order any saree or cloth on WhatsApp.</h2>
+        <p>Send us the saree name and your size. We share photos, video of the pallu, and the price. Delivery all over India.</p>
+        <div class="rows">
+          <a id="waRow" href="#"><b>WhatsApp</b><span>+91 81087 89081</span></a>
+          <div><b>Studio</b><span>Kanchipuram, Tamil Nadu &middot; open 10 am to 8 pm</span></div>
+          <div><b>Made by</b><span>PRSMC Digital Technologies</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn wa" id="waBig" href="#">Chat on WhatsApp <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
+          <a class="btn ghost" href="#rack">See the rack <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
+        </div>
+      </div>
+      <div class="hero-fig rv" data-s3>
+        <img src="assets/hero.jpg" alt="Nirvi showroom interior" loading="lazy">
+        <div class="quote">&ldquo;A saree is not bought. It is chosen, and then it is worn for a lifetime.&rdquo;</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <b>Nirvi<span style="color:var(--gold)">.</span></b>
+        <small>PRSMC DIGITAL TECHNOLOGIES</small>
+        <p>Handwoven Kanchipuram silk, real zari, and honest prices. Order on WhatsApp 8108789081.</p>
+      </div>
+      <div class="fcols">
+        <div>
+          <h4>Shop</h4>
+          <a href="#rack">The Rack</a>
+          <a href="#looks">Try the Look</a>
+          <a href="#bridal">Bridal</a>
+          <a href="#weave">The Weave</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="https://wa.me/918108789081" target="_blank" rel="noopener">WhatsApp 8108789081</a>
+          <a href="#visit">Kanchipuram, Tamil Nadu</a>
+          <a href="#visit">Delivery across India</a>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <a href="https://prsmcdigitaltechnologies.freedev.app/" target="_blank" rel="noopener">PRSMC Digital Technologies</a>
+          <a href="#home">Back to top</a>
+        </div>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>&copy; <span id="year"></span> Nirvi. All rights reserved.</span>
+      <span>Made by <a href="https://prsmcdigitaltechnologies.freedev.app/" target="_blank" rel="noopener">PRSMC Digital Technologies</a> &middot; WhatsApp <a href="https://wa.me/918108789081" target="_blank" rel="noopener">8108789081</a></span>
+    </div>
+  </div>
+</footer>
+</div>
+
+<div id="pdpView" class="pdp" hidden></div>
+
+<a class="fab" id="fab" href="https://wa.me/918108789081?text=Hi%20Nirvi%2C%20I%20want%20to%20order%20a%20saree." target="_blank" rel="noopener" aria-label="Order on WhatsApp 8108789081">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.2-.2.2-.3.3-.5v-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4 5 5 0 0 0 3 .6 2.5 2.5 0 0 0 1.6-1.2 2 2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
+  <span>Order on WhatsApp</span>
+</a>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mName">
+  <div class="sheet">
+    <button class="close" id="mClose" aria-label="Close">&times;</button>
+    <div class="pic"><img id="mImg" src="assets/maroon.jpg" alt=""></div>
+    <div class="body">
+      <small id="mCat">Silk saree</small>
+      <h3 id="mName">Temple Maroon Kanjivaram</h3>
+      <div class="price" id="mPrice">&#8377;42,000</div>
+      <p id="mDesc"></p>
+      <div class="sizes" id="mSizes">
+        <button class="on">Free size</button><button>With blouse stitching</button><button>Blouse + fall</button>
+      </div>
+      <div class="note">
+        <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+        <span>Real zari certificate, silk mark tag and video of the pallu on WhatsApp before you pay.</span>
+      </div>
+      <div class="mact">
+        <button class="btn primary" id="mAdd" type="button">Add to bag <i>+</i></button>
+        <a class="btn wa" id="mOrder" href="#" target="_blank" rel="noopener">WhatsApp <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
+      </div>
+      <a class="enq" id="mEnq" href="#" target="_blank" rel="noopener">Ask a question first</a>
+    </div>
+  </div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="cart" id="cart" aria-label="Shopping bag" aria-hidden="true">
+  <div class="cart-h">
+    <div><small>YOUR BAG</small><h3>Order sheet</h3></div>
+    <button class="x" id="cartClose" type="button" aria-label="Close bag">&times;</button>
+  </div>
+  <div class="cart-lines" id="cartLines"></div>
+  <div class="cart-foot" id="cartFoot" hidden>
+    <div class="tot"><span>Total (GST included)</span><b id="cSub">&#8377;0</b></div>
+    <div class="tot small"><span>GST 5% included in the price</span><b id="cGst">&#8377;0</b></div>
+    <details class="bill">
+      <summary>Billing details for the GST invoice</summary>
+      <div class="fields">
+        <label>Name<input id="cName" autocomplete="name" placeholder="Your name"></label>
+        <label>Phone<input id="cPhone" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile"></label>
+        <label class="full">Address<textarea id="cAddr" rows="2" placeholder="Door no, street, city, PIN"></textarea></label>
+        <label>State<select id="cState"></select></label>
+        <label>GSTIN (optional)<input id="cGstin" placeholder="Buyer GSTIN"></label>
+      </div>
+    </details>
+    <button class="btn primary wfull" id="btnInvoice" type="button">Make GST invoice <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></button>
+    <button class="btn wa wfull" id="btnCartWa" type="button">Send bag on WhatsApp <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></button>
+    <p class="fine">Free insured delivery across India. One tax invoice for the full bag.</p>
+  </div>
+</aside>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal invmod" id="invModal" role="dialog" aria-modal="true" aria-label="Tax invoice">
+  <div class="inv" tabindex="-1">
+    <div class="inv-actions">
+      <button class="btn ghost" id="invPrint" type="button">Print / Save PDF</button>
+      <button class="btn wa" id="invWa" type="button">Send on WhatsApp</button>
+      <button class="close" id="invClose" type="button" aria-label="Close invoice">&times;</button>
+    </div>
+    <div class="sent" id="invSent" hidden>
+      <div class="sent-tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+      <h3>Invoice sent on WhatsApp</h3>
+      <p>Your order details went to Nirvi on 8108789081. The bag is empty now.</p>
+      <div class="sent-rows">
+        <div><span>Invoice no</span><b id="sNo"></b></div>
+        <div><span>Total (GST included)</span><b id="sTot"></b></div>
+      </div>
+      <a class="sent-copy" id="sCopy" href="#">Copy invoice text again</a>
+      <div class="sent-act">
+        <button class="btn primary" id="sPrint" type="button">Print invoice</button>
+        <button class="btn ghost" id="sView" type="button">View full invoice</button>
+        <button class="btn wa" id="sWa" type="button">WhatsApp again</button>
+      </div>
+    </div>
+    <div class="inv-doc">
+      <div class="inv-top">
+        <div>
+          <b class="inv-logo">Nirvi<span>.</span></b>
+          <small>PRSMC DIGITAL TECHNOLOGIES</small>
+          <p id="invSeller"></p>
+        </div>
+        <div class="inv-ttl">
+          <h3>TAX INVOICE</h3>
+          <p>Invoice No <b id="iNo"></b></p>
+          <p>Date <b id="iDate"></b></p>
+          <p>Place of supply <b id="iPos"></b></p>
+        </div>
+      </div>
+      <div class="inv-bill">
+        <div><small>BILL TO</small><div id="iBill"></div></div>
+        <div><small>PAYMENT</small><div>UPI or bank transfer on WhatsApp<br>Free insured delivery, all India</div></div>
+      </div>
+      <table class="inv-tbl">
+        <thead><tr><th>#</th><th>Description</th><th>HSN</th><th>Qty</th><th>Rate</th><th>Taxable</th><th>CGST</th><th>SGST</th><th>IGST</th><th>Amount</th></tr></thead>
+        <tbody id="iRows"></tbody>
+      </table>
+      <div class="inv-sum" id="iSum"></div>
+      <div class="inv-word" id="iWords"></div>
+      <div class="inv-sign">
+        <div>Declaration: each saree is handwoven, so shade and zari may vary a little. Goods once sold are not returnable.</div>
+        <div class="sg">For Nirvi<br><br><br>Authorised signatory</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const PHONE='918108789081';
+const inr=n=>'\u20B9'+n.toLocaleString('en-IN');
+const wa=t=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(t);
+const $=s=>document.querySelector(s);
+const mk=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e};
+document.getElementById('year').textContent=new Date().getFullYear();
+
+/* nav */
+$('#waRow').href=wa('Hi Nirvi, I want to order a saree.');
+$('#waBig').href=wa('Hi Nirvi, I want to order a saree. Please share the collection.');
+$('#burger').onclick=()=>{const l=$('#links');const o=l.classList.toggle('open');$('#burger').setAttribute('aria-expanded',o)};
+document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>$('#links').classList.remove('open'));
+const secs=[...document.querySelectorAll('section[id]')];
+addEventListener('scroll',()=>{
+  if(document.body.classList.contains('on-pdp'))return;
+  const y=scrollY+180;let id='home';
+  secs.forEach(s=>{if(s.offsetTop<=y)id=s.id});
+  document.querySelectorAll('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
+  $('#heroBg').style.transform='translateY('+(scrollY*.18)+'px) scale(1.02)';
+},{passive:true});
+addEventListener('pointermove',e=>{
+  if(innerWidth<900)return;
+  const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
+  $('#heroBg').style.transform='translate('+(x*-14)+'px,'+(y*-10+scrollY*.18)+'px) scale(1.04)';
+});
+
+/* ticker */
+$('#tkTrack').innerHTML=('<span><b>TRY THE LOOK</b> Styled head to toe</span><span><b>PURE ZARI</b> Silver-core zari in every temple border</span><span><b>THE RACK</b> Browse the full rail of silks</span><span><b>BRIDAL</b> Heritage Kanjivarams for the muhurtham</span><span><b>THE WEAVE</b> Real silk, real handloom</span><span><b>WHATSAPP</b> Order on 8108789081</span>').repeat(3);
+$('#tkBtn').onclick=()=>{const t=$('#ticker');const p=t.classList.toggle('paused');$('#tkBtn').innerHTML=p?'&#9654;':'&#10074;&#10074;';$('#tkBtn').setAttribute('aria-label',p?'Play ticker':'Pause ticker')};
+
+/* ---------- bag, GST and invoice ---------- */
+const GST=5; /* percent, already included in the price */
+const SIZES=[{l:'Free size',a:0},{l:'With blouse stitching',a:1500},{l:'Blouse + fall',a:2200}];
+const SELLER={addr:'Kanchipuram, Tamil Nadu 631502',phone:'+91 81087 89081',gstin:'',state:'Tamil Nadu'};
+const r2=n=>Math.round(n*100)/100;
+const money=n=>'\u20B9'+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const money0=n=>'\u20B9'+Math.round(n).toLocaleString('en-IN');
+let lastInv=null;
+let tTimer;
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(tTimer);tTimer=setTimeout(()=>el.classList.remove('on'),2400)}
+function unlock(){if(!$('#cart').classList.contains('open')&&!$('#modal').classList.contains('open')&&!$('#invModal').classList.contains('open'))document.body.style.overflow=''}
+function openCart(){$('#cart').classList.add('open');$('#scrim').classList.add('on');$('#cart').setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+function closeCart(){$('#cart').classList.remove('open');$('#scrim').classList.remove('on');$('#cart').setAttribute('aria-hidden','true');unlock()}
+
+const Cart={items:[]
+  ,load(){try{const a=JSON.parse(localStorage.getItem('nirvi-cart')||'[]');this.items=Array.isArray(a)?a:[]}catch(e){this.items=[]}this.sync()}
+  ,save(){try{localStorage.setItem('nirvi-cart',JSON.stringify(this.items))}catch(e){}this.sync()}
+  ,add(it){
+    const k=it.id+'|'+it.size,f=this.items.find(x=>x.key===k),hsn=it.hsn||(it.cat==='Blouse'?'6211':'5007');
+    if(f)f.qty++;else this.items.push(Object.assign({key:k,qty:1,hsn},it));
+    this.save();toast('Added to bag');openCart();
+  }
+  ,qty(k,d){const it=this.items.find(x=>x.key===k);if(!it)return;it.qty+=d;if(it.qty<1)this.items=this.items.filter(x=>x.key!==k);this.save()}
+  ,remove(k){this.items=this.items.filter(x=>x.key!==k);this.save()}
+  ,count(){return this.items.reduce((s,x)=>s+x.qty,0)}
+  ,total(){return this.items.reduce((s,x)=>s+x.qty*x.price,0)}
+  ,sync(){
+    const n=this.count(),t=this.total(),g=r2(t-t/(1+GST/100));
+    document.querySelectorAll('[data-bagcount]').forEach(el=>{el.textContent=n;el.style.display=n?'grid':'none'});
+    $('#cSub').textContent=money0(t);$('#cGst').textContent=money(g);
+    const box=$('#cartLines');
+    if(!this.items.length){
+      box.innerHTML='<div class="cart-empty"><b>Your bag is empty.</b><p>Add a saree, a look or a blouse. We make one GST invoice for the full bag.</p><a class="btn primary" href="#rack" onclick="closeCart()">Browse the rack</a>'
+        +(lastInv?'<button class="btn ghost wfull" type="button" data-lastinv>View last invoice '+lastInv.no+'</button>':'')+'</div>';
+      $('#cartFoot').hidden=true;return;
+    }
+    $('#cartFoot').hidden=false;
+    box.innerHTML=this.items.map(x=>'<div class="cline">'
+      +(x.img?'<img src="'+x.img+'" alt="'+x.n+'">':'<div class="cthumb" style="background:'+(x.color||'#5c0714')+'"></div>')
+      +'<div class="cinfo"><b>'+x.n+'</b><small>'+x.size+'</small><div class="qty"><button type="button" data-q="-1" data-k="'+x.key+'" aria-label="One less">&minus;</button><span>'+x.qty+'</span><button type="button" data-q="1" data-k="'+x.key+'" aria-label="One more">+</button></div></div>'
+      +'<div class="cend"><b>'+money0(x.price*x.qty)+'</b><button type="button" class="rm" data-rm="'+x.key+'">Remove</button></div></div>').join('');
+  }
+};
+$('#bagBtn').onclick=e=>{e.preventDefault();openCart()};
+$('#cartClose').onclick=closeCart;
+$('#scrim').onclick=closeCart;
+$('#cartLines').addEventListener('click',e=>{
+  const q=e.target.closest('[data-q]');if(q){Cart.qty(q.dataset.k,+q.dataset.q);return}
+  const r=e.target.closest('[data-rm]');if(r)Cart.remove(r.dataset.rm);
+  if(e.target.closest('[data-lastinv]')){viewInvoice();return}
+});
+Cart.load();
+
+/* states, amount in words, invoice number */
+const STATES=['Tamil Nadu','Andhra Pradesh','Assam','Bihar','Chhattisgarh','Delhi','Goa','Gujarat','Haryana','Himachal Pradesh','Jharkhand','Karnataka','Kerala','Madhya Pradesh','Maharashtra','Odisha','Puducherry','Punjab','Rajasthan','Telangana','Uttar Pradesh','Uttarakhand','West Bengal','Other state'];
+$('#cState').innerHTML=STATES.map(s=>'<option>'+s+'</option>').join('');
+const ONES=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'];
+const TENS=['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];
+const u100=n=>n<20?ONES[n]:TENS[Math.floor(n/10)]+(n%10?' '+ONES[n%10]:'');
+function inWords(num){
+  num=Math.round(num);if(!num)return 'Rupees Zero Only';
+  let s='';const cr=Math.floor(num/10000000);num%=10000000;
+  const lk=Math.floor(num/100000);num%=100000;
+  const th=Math.floor(num/1000);num%=1000;
+  const hu=Math.floor(num/100);num%=100;
+  if(cr)s+=u100(cr)+' Crore ';
+  if(lk)s+=u100(lk)+' Lakh ';
+  if(th)s+=u100(th)+' Thousand ';
+  if(hu)s+=ONES[hu]+' Hundred ';
+  if(num)s+=(s?'and ':'')+u100(num)+' ';
+  return 'Rupees '+s.trim()+' Only';
+}
+function fyCode(){const d=new Date(),y=d.getMonth()+1>=4?d.getFullYear():d.getFullYear()-1;return String(y).slice(2)+'-'+String(y+1).slice(2)}
+function nextInvoiceNo(){const k='nirvi-inv-'+fyCode(),n=(+localStorage.getItem(k)||0)+1;localStorage.setItem(k,n);return 'NV/'+fyCode()+'/'+String(n).padStart(4,'0')}
+
+function viewInvoice(){
+  if(!lastInv)return;
+  $('#invSent').hidden=true;$('#invModal .inv').classList.remove('sent');
+  closeCart();
+  $('#invModal').classList.add('open');document.body.style.overflow='hidden';
+  $('#invModal .inv').focus();
+}
+function makeInvoice(){
+  if(!Cart.items.length){toast('Your bag is empty');openCart();return}
+  const name=($('#cName').value||'').trim(),phone=($('#cPhone').value||'').trim();
+  if(!name||!phone){
+    document.querySelector('.bill').open=true;$('#cName').focus();
+    toast('Add your name and phone for the invoice');return;
+  }
+  const addr=($('#cAddr').value||'').trim();
+  const state=$('#cState').value||'Tamil Nadu';
+  const bGst=($('#cGstin').value||'').trim().toUpperCase();
+  const inter=state!=='Tamil Nadu',rate=GST/100;
+  let taxable=0,gst=0,amtSum=0,rows='';
+  const lines=Cart.items.map((x,i)=>{
+    const amt=r2(x.price*x.qty),tx=r2(amt/(1+rate)),g=r2(amt-tx);
+    taxable=r2(taxable+tx);gst=r2(gst+g);amtSum=r2(amtSum+amt);
+    const cg=inter?0:r2(g/2),sg=inter?0:r2(g/2),ig=inter?g:0;
+    rows+='<tr><td>'+(i+1)+'</td><td><b>'+x.n+'</b><small>'+x.size+'</small></td><td>'+(x.hsn||'5007')+'</td><td>'+x.qty+'</td><td>'+money0(x.price)+'</td><td>'+money(tx)+'</td><td>'+money(cg)+'</td><td>'+money(sg)+'</td><td>'+money(ig)+'</td><td>'+money(amt)+'</td></tr>';
+    return {n:x.n,size:x.size,qty:x.qty,price:x.price,amt};
+  });
+  const cgst=inter?0:r2(gst/2),sgst=inter?0:r2(gst/2),igst=inter?gst:0;
+  const roundOff=r2(Math.round(amtSum)-amtSum),grand=Math.round(amtSum);
+  const no=nextInvoiceNo(),d=new Date(),pad=v=>String(v).padStart(2,'0');
+  const date=pad(d.getDate())+'-'+pad(d.getMonth()+1)+'-'+d.getFullYear();
+  $('#invSeller').innerHTML=SELLER.addr+'<br>WhatsApp '+SELLER.phone+'<br>GSTIN: '+(SELLER.gstin||'To be added')+'<br>State code 33';
+  $('#iNo').textContent=no;$('#iDate').textContent=date;$('#iPos').textContent=state;
+  $('#iBill').innerHTML='<b>'+name+'</b><br>'+(addr?addr+'<br>':'')+(phone?'Phone '+phone+'<br>':'')+(bGst?'GSTIN '+bGst+'<br>':'')+'Place of supply: '+state;
+  $('#iRows').innerHTML=rows;
+  $('#iSum').innerHTML='<div><span>Taxable value</span><b>'+money(taxable)+'</b></div>'
+    +(inter?'<div><span>IGST @ 5%</span><b>'+money(igst)+'</b></div>':'<div><span>CGST @ 2.5%</span><b>'+money(cgst)+'</b></div><div><span>SGST @ 2.5%</span><b>'+money(sgst)+'</b></div>')
+    +'<div><span>Round off</span><b>'+(roundOff<0?'-':'+')+money(Math.abs(roundOff))+'</b></div>'
+    +'<div class="gt"><span>Total payable</span><b>'+money0(grand)+'</b></div>';
+  $('#iWords').textContent='Amount in words: '+inWords(grand)+' (GST included).';
+  lastInv={no,date,name,phone,addr,state,bGst,inter,taxable,cgst,sgst,igst,grand,lines};
+  $('#invSent').hidden=true;$('#invModal .inv').classList.remove('sent');
+  $('#invModal').classList.add('open');document.body.style.overflow='hidden';
+  $('#invModal .inv').focus();
+}
+/* after the customer sends the invoice: clear the bag and show the short confirmation */
+function sendInvoice(){
+  if(!lastInv)return;
+  window.open(wa(invText()),'_blank');
+  Cart.items=[];Cart.save();
+  $('#sNo').textContent=lastInv.no;
+  $('#sTot').textContent=money0(lastInv.grand);
+  $('#invSent').hidden=false;$('#invModal .inv').classList.add('sent');
+  $('#invModal').classList.add('open');document.body.style.overflow='hidden';
+  $('#invModal').scrollTop=0;
+  toast('Invoice '+lastInv.no+' sent on WhatsApp');
+}
+function copyInv(){
+  const t=invText(),ok=()=>toast('Invoice text copied. Paste it in the WhatsApp chat.');
+  const fb=()=>{
+    const ta=mk('textarea');ta.value=t;ta.style.cssText='position:fixed;top:0;left:0;opacity:0';
+    document.body.append(ta);ta.select();
+    try{document.execCommand('copy');ok()}catch(e){toast('Could not copy. Tap Send on WhatsApp again.')}
+    ta.remove();
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fb);
+  else fb();
+}
+function invText(){
+  if(!lastInv)return 'Hi Nirvi, I want to order.';
+  const L=lastInv.lines.map((x,i)=>(i+1)+'. '+x.n+' ('+x.size+') x'+x.qty+' = '+money0(x.price*x.qty)).join('\n');
+  return 'Hi Nirvi, please confirm my order.\n\nTAX INVOICE '+lastInv.no+'\nDate '+lastInv.date+'\nName: '+lastInv.name+'\n'
+    +(lastInv.phone?'Phone: '+lastInv.phone+'\n':'')+(lastInv.addr?'Address: '+lastInv.addr+'\n':'')
+    +'\n'+L+'\n\nTaxable: '+money(lastInv.taxable)+'\n'
+    +(lastInv.inter?'IGST 5%: '+money(lastInv.igst):'CGST 2.5%: '+money(lastInv.cgst)+'\nSGST 2.5%: '+money(lastInv.sgst))
+    +'\nTotal payable: '+money0(lastInv.grand)+'\n\nDelivery free and insured, all India. Please share UPI or bank details.';
+}
+function cartText(){
+  const L=Cart.items.map((x,i)=>(i+1)+'. '+x.n+' ('+x.size+') x'+x.qty+' = '+money0(x.price*x.qty)).join('\n');
+  const t=Cart.total(),g=r2(t-t/(1+GST/100));
+  return 'Hi Nirvi, I want to order:\n'+L+'\n\nTotal (GST included): '+money0(t)+'\nGST 5% included: '+money(g)+'\nPlease make the GST invoice and share payment details.';
+}
+$('#btnInvoice').onclick=makeInvoice;
+$('#btnCartWa').onclick=()=>window.open(wa(cartText()),'_blank');
+$('#invWa').onclick=sendInvoice;
+$('#sCopy').onclick=e=>{e.preventDefault();copyInv()};
+$('#sWa').onclick=()=>window.open(wa(invText()),'_blank');
+$('#sPrint').onclick=()=>{document.body.classList.add('printing');window.print()};
+$('#sView').onclick=viewInvoice;
+$('#invClose').onclick=()=>{$('#invModal').classList.remove('open');unlock()};
+$('#invPrint').onclick=()=>{document.body.classList.add('printing');window.print()};
+addEventListener('afterprint',()=>document.body.classList.remove('printing'));
+$('#invModal').addEventListener('click',e=>{if(e.target.id==='invModal'){$('#invModal').classList.remove('open');unlock()}});
+
+/* products */
+const P=[
+  {n:'Temple Maroon Kanjivaram',cat:'Silk saree',p:42000,img:'assets/maroon.jpg',d:'Deep maroon pure silk with a wide gold zari temple border and a brocade pallu. Woven by hand over three weeks.'},
+  {n:'Peacock Green Kanjivaram',cat:'Silk saree',p:39500,img:'assets/green.jpg',d:'Peacock green silk with a gold zari border and mango motif pallu. A classic for the evening muhurtham.'},
+  {n:'Rani Pink Brocade',cat:'Silk saree',p:46800,img:'assets/pink.jpg',d:'Rani pink pure silk with a rich gold brocade pallu. The colour holds light like a temple lamp.'},
+  {n:'Temple Ivory Bridal',cat:'Bridal silk',p:68000,img:'assets/ivory.jpg',d:'Ivory Kanjivaram with heavy gold zari and woven temple motifs. Made for the muhurtham and every vow after.'},
+  {n:'Mustard Mango Silk',cat:'Silk saree',p:34500,img:'assets/yellow.jpg',d:'Mustard silk with maroon and gold zari border and a mango motif pallu. Bright for a day function.'},
+  {n:'Royal Blue Zari',cat:'Silk saree',p:51200,img:'assets/blue.jpg',d:'Royal blue pure silk with a gold zari border and a silver-gold brocade pallu.'},
+  {n:'Temple Gold Brocade',cat:'Zari & brocade',p:32000,img:'assets/rack-gold.jpg',d:'Temple gold brocade on a wooden hanger. Zari motifs across the body and a deep gold pallu.'},
+  {n:'Saffron Raw Silk Blouse',cat:'Blouse',p:3600,img:'assets/rack-blouse.jpg',d:'Saffron raw silk blouse with a gold embroidered neckline and sleeve edge. Stitched to your size.'}
+];
+const L=[
+  {n:'Ponni Kanjivaram',s:'Emerald saree \u00b7 temple gold border',img:'assets/look-green.jpg',p:39500},
+  {n:'Ivory Elephant Border',s:'Ivory saree \u00b7 dusty rose blouse',img:'assets/look-cream.jpg',p:32000},
+  {n:'Kanchi Rani',s:'Orange saree \u00b7 gold zari',img:'assets/look-orange.jpg',p:46800}
+];
+
+/* coverflow */
+function coverflow(root,items,make,onChange,opts){
+  const kids=[];
+  items.forEach((it,k)=>{const el=make(it,k);el.style.setProperty('--a',0);root.append(el);kids.push(el)});
+  let i=0;
+  function set(k){
+    i=(k+items.length)%items.length;
+    kids.forEach((c,j)=>{
+      let o=j-i;
+      if(o>items.length/2)o-=items.length;
+      if(o<-items.length/2)o+=items.length;
+      c.style.setProperty('--o',o);
+      c.style.setProperty('--a',Math.abs(o));
+      c.classList.toggle('on',o===0);
+      c.style.pointerEvents=Math.abs(o)>2?'none':'auto';
+    });
+    onChange&&onChange(i);
+  }
+  set(0);
+  let x0=null;
+  root.addEventListener('pointerdown',e=>{x0=e.clientX});
+  addEventListener('pointerup',e=>{
+    if(x0!==null&&Math.abs(e.clientX-x0)>45)set(i+(e.clientX<x0?1:-1));
+    x0=null;
+  });
+  return {set,next:()=>set(i+1),prev:()=>set(i-1),get:()=>i};
+}
+
+const rack=coverflow($('#rackFlow'),P,(it,k)=>{
+  const el=mk('article','card',`<img src="${it.img}" alt="${it.n}" loading="${k<3?'eager':'lazy'}"><span class="view">View details</span><div class="meta"><small>${it.cat}</small><h3>${it.n}</h3><b>${inr(it.p)}</b></div>`);
+  el.onclick=()=>{ if(el.classList.contains('on')) goProduct(it.slug); else rack.set(k); };
+  return el;
+},i=>{ $('#rackName').textContent=(i+1)+' of '+P.length+' \u00b7 '+P[i].n; });
+$('#rackNext').onclick=rack.next;$('#rackPrev').onclick=rack.prev;
+$('#rackStage').addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'){rack.next();e.preventDefault()}
+  if(e.key==='ArrowLeft'){rack.prev();e.preventDefault()}
+});
+
+/* looks */
+L.forEach((l,k)=>{
+  const el=mk('article','tilt',`<div class="media"><img src="${l.img}" alt="${l.n}" loading="lazy"><span class="glow"></span></div>
+    <div class="info"><div><h3>${l.n}</h3><small>${l.s}</small></div>
+    <div class="mini2"><button class="wa-mini bag-mini" type="button" aria-label="Add ${l.n} to bag">+</button>
+    <a class="wa-mini" target="_blank" rel="noopener" aria-label="Order ${l.n} on WhatsApp" href="${wa('Hi Nirvi, I like the '+l.n+' ('+inr(l.p)+'). Please share details to order.')}"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.2-.2.2-.3.3-.5v-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4 5 5 0 0 0 3 .6 2.5 2.5 0 0 0 1.6-1.2 2 2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg></a></div></div>`);
+  el.querySelector('.bag-mini').addEventListener('click',()=>Cart.add({id:'l'+k,n:l.n,cat:'Silk saree',size:'Free size',price:l.p,img:l.img}));
+  el.addEventListener('click',e=>{if(!e.target.closest('a,button'))goProduct(l.slug)});
+  el.addEventListener('pointermove',e=>{
+    const b=el.getBoundingClientRect();
+    const x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;
+    el.style.transform='rotateY('+((x-.5)*10)+'deg) rotateX('+((.5-y)*10)+'deg) translateY(-4px)';
+    el.querySelector('.glow').style.setProperty('--mx',(x*100)+'%');
+    el.querySelector('.glow').style.setProperty('--my',(y*100)+'%');
+  });
+  el.addEventListener('pointerleave',()=>{el.style.transform=''});
+  $('#looksGrid').append(el);
+});
+
+/* six moods */
+const M=[
+  {n:'Wedding Edit',img:'assets/mood1.jpg'},
+  {n:'Kanchipuram Icons',img:'assets/mood2.jpg'},
+  {n:'Banarasi Heirlooms',img:'assets/mood3.jpg'},
+  {n:'Festive Radiance',img:'assets/mood4.jpg'},
+  {n:'Zari Signatures',img:'assets/mood5.jpg'},
+  {n:'Bridal Elan',img:'assets/mood6.jpg'}
+];
+M.forEach(m=>{
+  const el=mk('button','mcard',`<img src="${m.img}" alt="${m.n} saree mood" loading="lazy"><span>${m.n}</span>`);
+  el.addEventListener('pointermove',e=>{
+    const b=el.getBoundingClientRect();
+    const x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;
+    el.style.transform='translateY(-8px) rotateY('+((x-.5)*12)+'deg) rotateX('+((.5-y)*12)+'deg)';
+  });
+  el.addEventListener('pointerleave',()=>{el.style.transform=''});
+  el.onclick=()=>window.open(wa('Hi Nirvi, I like the "'+m.n+'" look from Six Moods. Please share the saree, blouse and price.'),'_blank');
+  $('#moodsGrid').append(el);
+});
+
+/* bridal */
+const B=[
+  {n:'Manjal Kalyanam Pattu',d:'Pattu \u00b7 red-gold pallu',p:27300,img:'assets/bridal-manjal.jpg',tag:'Bridal pick'},
+  {n:'Maroon Muhurtham',d:'Pure Kanchipuram silk \u00b7 peacock-motif zari pallu',p:68000,img:'assets/maroon.jpg',tag:'Bestseller'},
+  {n:'Rani Gold',d:'Kanchipuram silk \u00b7 rich double-sided zari pallu',p:74500,img:'assets/pink.jpg',tag:'New'},
+  {n:'Temple Ivory',d:'Silk with gold zari \u00b7 temple border and mango motifs',p:59000,img:'assets/ivory.jpg',tag:''},
+  {n:'Emerald Vow',d:'Pure silk \u00b7 peacock-green pallu with kasavu edge',p:71000,img:'assets/green.jpg',tag:''}
+];
+const bridal=coverflow($('#bStage'),B,(it,k)=>{
+  const el=mk('article','bcard',`${it.tag?'<span class="tag">'+it.tag+'</span>':''}<img src="${it.img}" alt="${it.n}" loading="lazy"><div class="cap"><h3>${it.n}</h3><b>${inr(it.p)}</b></div>`);
+  el.onclick=()=>{ if(el.classList.contains('on')) goProduct(it.slug); else bridal.set(k); };
+  return el;
+},i=>{
+  const b=B[i];
+  $('#bName').textContent=b.n;$('#bDesc').textContent=b.d+' \u00b7 '+inr(b.p);
+  $('#bWa').href=wa('Hi Nirvi, I want to order the bridal saree "'+b.n+'" ('+inr(b.p)+'). Please share the pallu video and delivery details.');
+  $('#bAdd').onclick=()=>Cart.add({id:'b'+i,n:b.n,cat:'Bridal silk',size:'Free size',price:b.p,img:b.img});
+});
+$('#bNext').onclick=bridal.next;$('#bPrev').onclick=bridal.prev;
+
+/* ---------- one page for every saree ---------- */
+const META={
+  'Temple Maroon Kanjivaram':{slug:'temple-maroon',tag:'Bestseller',sp:{Border:'9 inch gold temple border',Pallu:'Brocade pallu with peacock and mango'}},
+  'Peacock Green Kanjivaram':{slug:'peacock-green',sp:{Border:'5 inch gold zari border',Pallu:'Mango motif pallu'}},
+  'Rani Pink Brocade':{slug:'rani-pink-brocade',sp:{Pallu:'Rich gold brocade pallu',Weight:'820 g'}},
+  'Temple Ivory Bridal':{slug:'temple-ivory-bridal',tag:'Bridal',sp:{Border:'Heavy gold zari temple border',Weight:'920 g'}},
+  'Mustard Mango Silk':{slug:'mustard-mango-silk',sp:{Border:'Maroon and gold zari border'}},
+  'Royal Blue Zari':{slug:'royal-blue-zari',sp:{Pallu:'Silver-gold brocade pallu'}},
+  'Temple Gold Brocade':{slug:'temple-gold-brocade',sp:{Border:'Zari motifs across the body',Weight:'640 g'}},
+  'Saffron Raw Silk Blouse':{slug:'saffron-blouse',sp:{Silk:'Handloom raw silk',Zari:'Gold embroidered neckline',Border:'Piped sleeve edge',Pallu:'Cotton lined',Length:'Stitched to your size',Weight:'310 g'}},
+  'Ponni Kanjivaram':{slug:'ponni-kanjivaram',cat:'Silk saree',sp:{Border:'Temple gold border'}},
+  'Ivory Elephant Border':{slug:'ivory-elephant-border',cat:'Silk saree',sp:{Border:'Elephant motif border',Pallu:'Dusty rose pallu'}},
+  'Kanchi Rani':{slug:'kanchi-rani',cat:'Silk saree',sp:{Border:'Gold zari border'}},
+  'Manjal Kalyanam Pattu':{slug:'manjal-kalyanam-pattu',cat:'Bridal silk',sp:{Border:'Red and gold temple border',Pallu:'Red-gold pallu'}},
+  'Maroon Muhurtham':{slug:'maroon-muhurtham',cat:'Bridal silk',tag:'Bestseller',sp:{Border:'Heavy gold zari temple border',Weight:'920 g'}},
+  'Rani Gold':{slug:'rani-gold',cat:'Bridal silk',tag:'New',sp:{Pallu:'Double-sided zari pallu',Weight:'860 g'}},
+  'Temple Ivory':{slug:'temple-ivory',cat:'Bridal silk',sp:{Border:'Temple gopuram border'}},
+  'Emerald Vow':{slug:'emerald-vow',cat:'Bridal silk',sp:{Border:'Kasavu edge border'}}
+};
+[...P,...L,...B].forEach(x=>Object.assign(x,META[x.n]||{}));
+const SPEC_DEF={Silk:'Pure mulberry silk, 3-ply',Zari:'Real silver-core zari, gold dipped',Border:'Gold zari temple border',Pallu:'Brocade pallu with mango motifs',Length:'6.3 m saree + 0.8 m blouse',Weight:'780 g'};
+const BL_SPEC={Silk:'Handloom raw silk',Zari:'Gold embroidered neckline',Border:'Piped sleeve edge',Pallu:'Cotton lined',Length:'Stitched to your size',Weight:'310 g'};
+const TICK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+function shots(cat){
+  const bl=cat==='Blouse';
+  return [{l:bl?'Full blouse':'Full drape',p:'50% 20%',z:1},{l:bl?'Neckline':'Pallu close-up',p:bl?'50% 22%':'32% 60%',z:2.2},{l:bl?'Sleeve':'Border close-up',p:bl?'22% 55%':'50% 94%',z:2.6},{l:bl?'Back':'Bodice close-up',p:bl?'50% 55%':'50% 26%',z:2.2}];
+}
+function makeProduct(it){
+  const cat=it.cat||'Silk saree',bl=cat==='Blouse',intro=it.d||it.s||'';
+  return Object.assign({
+    cat,intro,shots:shots(cat),
+    specs:Object.assign({},bl?BL_SPEC:SPEC_DEF,it.sp||{}),
+    story:'Each '+cat.toLowerCase()+' is woven on a pit loom in Kanchipuram. '+intro+' The weaver knots the zari by hand, so the border sits flat and the pallu falls straight. A fresh weave takes three to four weeks.',
+    care:bl?'Hand wash in cold water and dry in shade. Iron on low heat on the reverse side.':'Dry clean only. Store folded in a muslin cloth and change the fold every three months. Keep away from perfume.'
+  },it);
+}
+const PRODUCTS=[...P,...L,...B].map(makeProduct);
+const bySlug=s=>PRODUCTS.find(x=>x.slug===s);
+let pdpItem=null,pdpShot=0,pdShotFn=null;
+function related(it){
+  const pool=PRODUCTS.filter(x=>x.slug!==it.slug);
+  const out=pool.filter(x=>x.cat===it.cat).slice(0,3);
+  pool.forEach(x=>{if(out.length<3&&!out.includes(x))out.push(x)});
+  return out.slice(0,3);
+}
+function goProduct(slug){location.hash='#/saree/'+slug}
+function renderPDP(it){
+  pdpItem=it;pdpShot=0;
+  const ps=it.shots,bridal=it.cat==='Bridal silk';
+  const sizes=SIZES.map((s,i)=>'<button type="button" data-size="'+i+'"'+(i?'':' class="on"')+'>'+s.l+(s.a?' (+'+inr(s.a)+')':'')+'</button>').join('');
+  const thumbs=ps.map((s,i)=>'<button type="button" data-shot="'+i+'"'+(i?'':' class="on"')+' aria-label="'+s.l+'"><img src="'+it.img+'" alt="" style="object-position:'+s.p+'"></button>').join('');
+  const specs=Object.entries(it.specs).map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('');
+  const tiles=ps.slice(1).map((s,i)=>'<figure class="pd-tile" data-s3 style="--sp:'+(i===1?'-0.7':i===2?'1.2':'0.6')+'"><img src="'+it.img+'" alt="'+it.n+' '+s.l+'" loading="lazy" style="object-position:'+s.p+';--z:'+s.z+';--ox:'+s.p.split(' ')[0]+';--oy:'+s.p.split(' ')[1]+'"><span>'+s.l+'</span></figure>').join('');
+  const rel=related(it).map(r=>'<a class="pd-card" href="#/saree/'+r.slug+'"><div class="im"><img src="'+r.img+'" alt="'+r.n+'" loading="lazy"></div><div><small>'+r.cat+'</small><b>'+r.n+'</b><span>'+inr(r.p)+'</span></div></a>').join('');
+  const html='<div class="pdp-crumb wrap"><a href="#home">Home</a><i>/</i><a href="'+(bridal?'#bridal':'#rack')+'">'+(bridal?'Bridal':'The Rack')+'</a><i>/</i><span>'+it.n+'</span></div>'
+  +'<div class="pdp-hero wrap"><div class="pdp-gal"><div class="pdp-shot" data-s3><img id="pdImg" src="'+it.img+'" alt="'+it.n+'" style="object-position:'+ps[0].p+';--z:'+ps[0].z+';--ox:'+ps[0].p.split(' ')[0]+';--oy:'+ps[0].p.split(' ')[1]+'"><span class="pd-label" id="pdLabel">'+ps[0].l+'</span></div><div class="pd-thumbs" id="pdThumbs">'+thumbs+'</div><p class="pd-hint">Tap a crop to see the pallu, border and body. Every price includes GST and delivery is free and insured across India.</p></div>'
+  +'<div class="pdp-info"><span class="eyebrow">'+it.cat+'</span>'+(it.tag?'<span class="pd-tag">'+it.tag+'</span>':'')
+  +'<h1>'+it.n+'</h1>'
+  +'<div class="pdp-price"><b id="pdPrice">'+inr(it.p)+'</b><small>GST included &middot; free insured delivery</small></div>'
+  +'<p class="pdp-intro">'+it.intro+'</p>'
+  +'<div class="pd-facts"><div>'+TICK+'Pure zari, handwoven</div><div>'+TICK+'Silk mark tag in the box</div><div>'+TICK+'Pallu video on WhatsApp</div><div>'+TICK+'7-day exchange</div></div>'
+  +'<div class="sizes" id="pdSizes">'+sizes+'</div>'
+  +'<div class="pdp-act"><button class="btn primary" id="pdAdd" type="button">Add to bag <i>+</i></button><a class="btn wa" id="pdWa" href="#" target="_blank" rel="noopener">Order on WhatsApp <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a></div>'
+  +'<div class="pdp-acc"><details open><summary>The details</summary><div class="in"><div class="spec">'+specs+'</div></div></details><details><summary>Weave and care</summary><div class="in"><p>'+it.story+'</p><p>'+it.care+'</p></div></details><details><summary>Delivery and returns</summary><div class="in"><p>Free insured delivery in 5 to 7 days. We send the pallu video and the bill before you pay. Unused pieces with the tag can be exchanged in 7 days. Custom weaves take three to four weeks.</p></div></details></div>'
+  +'</div></div>'
+  +'<section class="pdp-band"><div class="wrap"><div class="head rv"><div><span class="eyebrow">The details</span><h2 style="margin-top:14px">Closer, <em>thread by thread.</em></h2></div><div class="side"><b>'+it.n+'</b>Three close views of the same piece. Scroll to see each crop move.</div></div><div class="pd-tiles">'+tiles+'</div></div></section>'
+  +'<section class="pdp-story"><div class="wrap pd-story"><figure data-s3><img src="'+it.img+'" alt="'+it.n+' weave" loading="lazy" style="object-position:50% 62%"></figure><div><span class="eyebrow">The weave</span><h2 style="margin-top:14px">Made on a pit loom, <em>not a power loom.</em></h2><p>'+it.story+'</p><div class="pd-nums"><div><b>3-4</b><small>Weeks to weave</small></div><div><b>'+it.specs.Weight+'</b><small>Finished weight</small></div><div><b>5%</b><small>GST included</small></div></div></div></div></section>'
+  +'<section class="pdp-more"><div class="wrap"><div class="head rv"><div><span class="eyebrow">More silk</span><h2 style="margin-top:14px">You may also <em>like.</em></h2></div><div class="side"><b>Same loom, same zari</b>Tap a saree to open its full page.</div></div><div class="pd-rel">'+rel+'</div></div></section>'
+  +'<div class="pdp-bar" id="pdpBar"><div class="nm"><b>'+it.n+'</b><small id="pdBarPrice">'+inr(it.p)+'</small></div><button class="btn primary" id="pdBarAdd" type="button">Add to bag</button><a class="btn wa" id="pdBarWa" href="#" target="_blank" rel="noopener">WhatsApp</a></div>';
+  $('#siteView').hidden=true;
+  const pv=$('#pdpView');pv.hidden=false;pv.innerHTML=html;
+  document.body.classList.add('on-pdp');
+  document.title=it.n+' \u00b7 Nirvi \u00b7 PRSMC Digital Technologies';
+  scrollTo({top:0,left:0,behavior:'instant'});
+  let size=0;
+  const price=()=>it.p+SIZES[size].a;
+  const say=p=>'Hi Nirvi, I want to order "'+it.n+'" ('+inr(p)+'). Option: '+SIZES[size].l+'. Please share the pallu video and payment details.';
+  function sync(){
+    const p=price();
+    $('#pdPrice').textContent=inr(p);$('#pdBarPrice').textContent=inr(p);
+    $('#pdWa').href=wa(say(p));$('#pdBarWa').href=wa(say(p));
+  }
+  function shot(i){
+    const s=ps[i];pdpShot=i;const im=$('#pdImg');
+    im.style.objectPosition=s.p;im.style.setProperty('--z',s.z);
+    $('#pdLabel').textContent=s.l;
+    document.querySelectorAll('#pdThumbs button').forEach((b,j)=>b.classList.toggle('on',j===i));
+  }
+  pdShotFn=shot;
+  $('#pdSizes').onclick=e=>{const b=e.target.closest('[data-size]');if(!b)return;size=+b.dataset.size;document.querySelectorAll('#pdSizes button').forEach(x=>x.classList.toggle('on',x===b));sync()};
+  const add=()=>Cart.add({id:'saree-'+it.slug,n:it.n,cat:it.cat,size:SIZES[size].l,price:price(),img:it.img});
+  $('#pdAdd').onclick=add;$('#pdBarAdd').onclick=add;
+  $('#pdThumbs').onclick=e=>{const b=e.target.closest('[data-shot]');if(b)shot(+b.dataset.shot)};
+  sync();reveal();collect();onScroll();
+}
+function showSite(h){
+  const pv=$('#pdpView');
+  if(pv&&!pv.hidden){pv.hidden=true;pv.innerHTML=''}
+  pdShotFn=null;pdpItem=null;
+  $('#siteView').hidden=false;
+  document.body.classList.remove('on-pdp');
+  document.title='Nirvi \u00b7 Kanchipuram Silk \u00b7 PRSMC Digital Technologies';
+  const id=(h||'').length>1&&(h||'').charAt(0)==='#'&&h.charAt(1)!=='/'?h:'';
+  if(id){const el=document.querySelector(id);if(el)setTimeout(()=>el.scrollIntoView(),20)}
+  reveal();collect();onScroll();
+}
+function route(){
+  const m=(location.hash||'').match(/^#\/saree\/([a-z0-9-]+)$/i);
+  const it=m&&bySlug(m[1]);
+  if(it){renderPDP(it);return}
+  if(m){toast('That saree page is not found');showSite('#rack');return}
+  showSite(location.hash);
+}
+addEventListener('keydown',e=>{
+  if(!pdShotFn||!pdpItem)return;
+  if($('#cart').classList.contains('open')||$('#invModal').classList.contains('open'))return;
+  const n=pdpItem.shots.length;
+  if(e.key==='ArrowRight'){pdShotFn((pdpShot+1)%n);e.preventDefault()}
+  if(e.key==='ArrowLeft'){pdShotFn((pdpShot-1+n)%n);e.preventDefault()}
+});
+
+/* modal */
+let cur=0;
+function openModal(k){
+  cur=k;const it=P[k];
+  $('#mImg').src=it.img;$('#mImg').alt=it.n;
+  $('#mCat').textContent=it.cat;$('#mName').textContent=it.n;$('#mDesc').textContent=it.d;
+  const opts=[...$('#mSizes').querySelectorAll('button')];
+  const opt=()=>{const i=Math.max(0,opts.findIndex(b=>b.classList.contains('on')));return {size:SIZES[i].l,price:it.p+SIZES[i].a}};
+  const say=o=>'Hi Nirvi, I want to order "'+it.n+'" ('+inr(o.price)+'). Option: '+o.size+'. Please share payment and delivery details.';
+  function sync(){const o=opt();$('#mPrice').textContent=inr(o.price);$('#mOrder').href=wa(say(o))}
+  opts.forEach((b,i)=>{
+    b.textContent=SIZES[i].l+(SIZES[i].a?' (+'+inr(SIZES[i].a)+')':'');
+    b.classList.toggle('on',i===0);
+    b.onclick=()=>{opts.forEach(x=>x.classList.remove('on'));b.classList.add('on');sync()};
+  });
+  sync();
+  $('#mAdd').onclick=()=>{const o=opt();Cart.add({id:'p'+k,n:it.n,cat:it.cat,size:o.size,price:o.price,img:it.img});closeModal()};
+  $('#mEnq').href=wa('Hi Nirvi, I have a question about "'+it.n+'".');
+  $('#modal').classList.add('open');document.body.style.overflow='hidden';$('#mClose').focus();
+}
+function closeModal(){$('#modal').classList.remove('open');unlock()}
+$('#mClose').onclick=closeModal;
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+addEventListener('keydown',e=>{
+  if(e.key==='Escape')closeModal();
+  if(e.key==='ArrowRight'&&$('#modal').classList.contains('open'))openModal((cur+1)%P.length);
+  if(e.key==='ArrowLeft'&&$('#modal').classList.contains('open'))openModal((cur-1+P.length)%P.length);
+});
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+function reveal(){document.querySelectorAll('.rv:not(.in),.fade:not(.in)').forEach(el=>io.observe(el))}
+reveal();
+
+/* 3D weave */
+(function(){
+  const W=[
+    {n:'Magenta Shot Silk',c:'#c2185b',p:22140},
+    {n:'Palace Blue',c:'#2c3e8f',p:26800},
+    {n:'Bengal Garden',c:'#1c6b50',p:31800},
+    {n:'Kanchi Rani',c:'#d96a1a',p:38200},
+    {n:'Royal Violet',c:'#5a1d9a',p:63810},
+    {n:'Temple Gold',c:'#c9a24b',p:48500}
+  ];
+  const box=$('#weaveBox'),cv=$('#cv');
+  const setWa=i=>$('#weaveWa').href=wa('Hi Nirvi, I want to order the silk "'+W[i].n+'" ('+inr(W[i].p)+'). Please share details.');
+  W.forEach((w,i)=>{
+    const b=mk('button','sw'+(i===0?' on':''));b.style.background=w.c;b.setAttribute('aria-label',w.n);
+    b.onclick=()=>pick(i);$('#swatches').append(b);
+  });
+  let sel=0;
+  $('#weaveAdd').onclick=()=>Cart.add({id:'w'+sel,n:W[sel].n,cat:'Silk saree',size:'Free size',price:W[sel].p,color:W[sel].c,img:''});
+  function pick(i){
+    sel=i;
+    document.querySelectorAll('#swatches .sw').forEach((b,j)=>b.classList.toggle('on',j===i));
+    $('#wn').textContent=W[i].n;$('#wp').textContent=inr(W[i].p)+' \u00b7 handwoven to order';
+    setWa(i);color();
+  }
+  if(!window.THREE){
+    box.innerHTML='<div style="position:absolute;inset:0;display:grid;place-items:center;padding:30px;text-align:center;color:#e8d3ae">The 3D weave needs WebGL. Order any silk on WhatsApp 8108789081.</div>';
+    pick(0);
+    return;
+  }
+  const rd=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,60);cam.position.z=9;
+  sc.add(new THREE.AmbientLight(0xffffff,.8));
+  const dl=new THREE.DirectionalLight(0xfff2d6,1.2);dl.position.set(3,4,6);sc.add(dl);
+  const grp=new THREE.Group();sc.add(grp);
+  const rb=[];
+  for(let p=0;p<6;p++){
+    const g=new THREE.PlaneGeometry(13,.85,180,1);
+    const m=new THREE.MeshStandardMaterial({side:THREE.DoubleSide,roughness:.32,metalness:.4});
+    const me=new THREE.Mesh(g,m);me.userData={p,b:g.attributes.position.array.slice()};grp.add(me);rb.push(me);
+  }
+  function color(){
+    const c=new THREE.Color(W[sel].c),gd=new THREE.Color('#e3c46c'),iv=new THREE.Color('#fbf1dc'),ms=new THREE.Color('#7a0f22');
+    [c,gd,c,iv,ms,c].forEach((k,i)=>rb[i].material.color.copy(k));
+  }
+  color();
+  let mx=0,my=0;
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+  function size(){
+    const w=box.clientWidth,h=box.clientHeight;
+    rd.setSize(w,h,false);rd.setPixelRatio(Math.min(devicePixelRatio,2));
+    cam.aspect=w/h;cam.updateProjectionMatrix();
+  }
+  size();addEventListener('resize',size);
+  let tw=1.4,vis=true;
+  new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+  let running=false;
+  function loop(t){
+    if(!running)return;
+    requestAnimationFrame(loop);if(!vis)return;
+    t*=.001;tw+=((1+mx*6)-tw)*.05;
+    rb.forEach(m=>{
+      const a=m.geometry.attributes.position.array,{p,b}=m.userData;
+      for(let k=0;k<a.length;k+=3){
+        const x=b[k],r=b[k+1],ang=x*tw*.45+t*.9+p*1.1;
+        a[k]=x;a[k+1]=Math.sin(ang)*(r+.5)+Math.sin(x*.5+t*.6+p)*.7;a[k+2]=Math.cos(ang)*(r+.5)+p*.1-.3;
+      }
+      m.geometry.attributes.position.needsUpdate=true;m.geometry.computeVertexNormals();
+    });
+    grp.rotation.y=mx*.55;grp.rotation.x=my*.4;
+    rd.render(sc,cam);
+  }
+  new IntersectionObserver(e=>{if(e[0].isIntersecting&&!running){running=true;requestAnimationFrame(loop)}},{threshold:.1}).observe(box);
+})();
+
+/* scroll effects: progress line and 3D tilt on scroll */
+['#rackFlow','#bStage','.moods','.looks','.weave-box'].forEach(s=>{const el=$(s);if(el)el.setAttribute('data-s3','')});
+const prog=$('#prog');
+const noMo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let s3=[];
+function collect(){s3=[...document.querySelectorAll('[data-s3]')]}
+function onScroll(){
+  const doc=document.documentElement;
+  prog.style.width=(doc.scrollTop/Math.max(1,doc.scrollHeight-innerHeight)*100).toFixed(2)+'%';
+  const nav=document.querySelector('.nav');if(nav)nav.classList.toggle('scrolled',scrollY>70);
+  const bar=$('#pdpBar');if(bar)bar.classList.toggle('on',scrollY>520);
+  if(document.body.classList.contains('on-pdp'))document.querySelectorAll('#links a').forEach(a=>a.classList.remove('on'));
+  if(noMo)return;
+  const vh=innerHeight;
+  s3.forEach(el=>{
+    const r=el.getBoundingClientRect();
+    if(r.bottom<-160||r.top>vh+160)return;
+    const t=Math.max(-1,Math.min(1,((r.top+r.height/2)-vh/2)/(vh*.8)));
+    el.style.setProperty('--s3',t.toFixed(3));
+  });
+  const hi=document.querySelector('.hero-in');
+  if(hi&&!document.body.classList.contains('on-pdp'))hi.style.transform='translateY('+(scrollY*.16)+'px)';
+}
+let ticking=false;
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(()=>{ticking=false;onScroll()})}},{passive:true});
+addEventListener('resize',onScroll);
+addEventListener('hashchange',route);
+collect();reveal();onScroll();route();
+</script>
+</body>
+</html>
